@@ -1,27 +1,40 @@
 # Circular_LED_BOB
 
-Circular LED breakout board
+Circular LED breakout board (placeholder - mostly empty)
 
 ## At a Glance
 
 - **Status**: Partial / WIP
-- **Board size**: (unknown)
+- **Board size**: 203.36 x 203.36 mm
 - **Layers**: 2
-- **Components**: ?
+- **Components**: 1
 
-## Renders
+## Schematic
+
+![Schematic](reports/schematic.png)
+
+Full PDF: [reports/schematic.pdf](reports/schematic.pdf)
+
+## Component Roles
+
+- Placeholder / early-stage project. Only the project scaffolding has been created; component selection is pending.
+
+## PCB
 
 ![3D top](reports/board-3d.png)
 
 ![3D bottom](reports/board-3d-back.png)
 
-**PCB top**
+**Top copper**
 
 ![PCB top](reports/pcb-top.svg)
 
-**PCB bottom**
+**Bottom copper**
 
 ![PCB bottom](reports/pcb-bottom.svg)
+
+## Bill of Materials
+
 
 ## Files
 
@@ -32,10 +45,6 @@ Circular LED breakout board
 - `reports/bom.csv` - bill of materials
 - `reports/pcb-top.svg`, `reports/pcb-bottom.svg` - copper artwork
 - `reports/board-stats.json` - KiCad-generated board statistics
-
-## Notes
-
-Mostly empty - placeholder repo
 
 ---
 
