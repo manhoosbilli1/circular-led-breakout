@@ -1,0 +1,74 @@
+{
+  "metadata": {
+    "date": "2026-05-18T04:19:26",
+    "generator": "KiCad 10.0.1",
+    "project": "Circular_LED_BOB",
+    "board_name": "Circular_LED_BOB"
+  },
+  "board": {
+    "has_outline": true,
+    "width": "203.3552 mm",
+    "height": "203.3554 mm",
+    "area": "31336.307 mm²",
+    "front_component_density": "0.46",
+    "back_component_density": "0.03",
+    "front_copper_area": "6.138 mm²",
+    "back_copper_area": "6.138 mm²",
+    "min_track_clearance": "2147.4836 mm",
+    "min_track_width": "2147.4836 mm",
+    "min_drill_diameter": "0.9100 mm",
+    "board_thickness": "1.6000 mm",
+    "front_footprint_area": "144.911 mm²",
+    "back_footprint_area": "9.82 mm²",
+    "front_footprint_density": "0.46",
+    "back_footprint_density": "0.03"
+  },
+  "pads": {
+    "through_hole": 4,
+    "smd": 0,
+    "connector": 0,
+    "npth": 0,
+    "castellated": 0,
+    "press_fit": 0
+  },
+  "vias": {
+    "through": 0,
+    "blind": 0,
+    "buried": 0,
+    "micro": 0
+  },
+  "components": {
+    "tht": {
+      "front": 1,
+      "back": 0,
+      "total": 1
+    },
+    "smd": {
+      "front": 0,
+      "back": 0,
+      "total": 0
+    },
+    "unspecified": {
+      "front": 0,
+      "back": 0,
+      "total": 0
+    },
+    "total": {
+      "front": 1,
+      "back": 0,
+      "total": 1
+    }
+  },
+  "drill_holes": [
+    {
+      "count": 4,
+      "shape": "Round",
+      "x_size": "0.9100 mm",
+      "y_size": "0.9100 mm",
+      "plated": true,
+      "source": "Pad",
+      "start_layer": "F.Cu",
+      "stop_layer": "B.Cu"
+    }
+  ]
+}
